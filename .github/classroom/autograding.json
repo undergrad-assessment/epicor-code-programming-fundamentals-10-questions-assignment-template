@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Q1: Reverse Array",
+    "setup": "pip install pytest",
+    "run": "python -m pytest tests/test_solution.py::TestReverseArray -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q2: Second Largest",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestSecondLargest -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q3: Rotate Array",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestRotateArray -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q4: Max Subarray Sum",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestMaxSubarraySum -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q5: Palindrome Check",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestIsPalindrome -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q6: Remove Duplicates",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestRemoveDuplicates -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q7: Reverse Words",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestReverseWords -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q8: Prime Check",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestIsPrime -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q9: Fibonacci",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestFibonacci -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  },
+  {
+    "name": "Q10: Find Missing Number",
+    "setup": "",
+    "run": "python -m pytest tests/test_solution.py::TestFindMissingNumber -v",
+    "input": "",
+    "output": "passed",
+    "comparison": "included",
+    "timeout": 10,
+    "points": 10
+  }
+]
